@@ -30,7 +30,7 @@ Aprender a:
 ---
 
 ## 🖼️ Prévia
-![imagem]()
+![imagem](https://github.com/moisesvinicius404/landing-page-tailwind/blob/main/img-landing-page.png)
 
 ---
 
